@@ -1,0 +1,4 @@
+@import "tailwindcss";
+body{background:radial-gradient(120% 70% at 50% 0%,#4a1d3f,#1b0f1f 70%) fixed #1b0f1f;color:#fff1e8;min-height:100svh}
+input[type=range]{accent-color:#ff7a9c;width:100%}
+button:focus-visible,label:focus-within{outline:2px solid #ffc46b;outline-offset:2px}
